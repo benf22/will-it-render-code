@@ -2,7 +2,7 @@
 
 Ben Fishman¹ · Dvir Samuel² · Gal Chechik¹² · Idan Schwartz¹ — ¹Bar-Ilan University, ²NVIDIA
 
-**[Project page](https://benf22.github.io/will-it-render/)** · **[Models 🤗](https://huggingface.co/benf22/will-it-render)** · Paper (coming soon)
+**[Project page](https://benf22.github.io/will-it-render/)** · **[arXiv](https://arxiv.org/abs/2611.40949)** · **[Models 🤗](https://huggingface.co/benf22/will-it-render)**
 
 > **TL;DR** — **The problem:** not all requested objects are rendered by text-to-video models.
 > **Our solution:** train a tiny model (37k parameters) on the generator's attention maps that

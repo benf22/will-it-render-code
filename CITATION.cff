@@ -7,6 +7,10 @@ license: MIT
 repository-code: "https://github.com/benf22/will-it-render-code"
 url: "https://benf22.github.io/will-it-render/"
 repository-artifact: "https://huggingface.co/benf22/will-it-render"
+identifiers:
+  - type: other
+    value: "arXiv:2611.40949"
+    description: "arXiv preprint"
 authors:
   - family-names: Fishman
     given-names: Ben
@@ -34,3 +38,4 @@ preferred-citation:
       given-names: Idan
   collection-title: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
   year: 2027
+  url: "https://arxiv.org/abs/2611.40949"
