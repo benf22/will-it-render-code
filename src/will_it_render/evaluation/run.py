@@ -9,7 +9,7 @@ often the requested objects actually render. Two modes:
     # (B) you have a videos directory -> run the object detectors, then aggregate
     #     (needs the [detectors] extra; one subdir per clip with a feature_metadata.json,
     #      or pass --prompts to supply target_words)
-    python -m will_it_render.evaluation.run --videos out/clips --prompts data/WIR_testset/wir_testset.csv
+    python -m will_it_render.evaluation.run --videos out/clips --prompts wir_testset.csv
 
 Metrics (from will_it_render.evaluation.metrics.metrics_utils):
   * det-all   = all_objects_present_rate   — fraction of clips with EVERY requested object present

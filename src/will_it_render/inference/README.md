@@ -17,7 +17,7 @@ wir-run --bundle <bundle-dir> --prompt "a kite and a baseball bat" \
 # config/CSV driven (whole test set); pick the recipe from configs/steering/
 python -m will_it_render.inference.steer \
     --config configs/steering/wan.yaml \
-    --prompts_csv data/WIR_testset/wir_testset.csv --output_dir out/wir_wan
+    --prompts_csv wir_testset.csv --output_dir out/wir_wan
 ```
 
 ## Files

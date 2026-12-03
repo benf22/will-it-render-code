@@ -4,9 +4,10 @@
         --manual_prompts_csv my_prompts.csv \
         --output validated_prompts.csv
 
-The input CSV needs `prompt`, `object_name`, `target_words` columns (see data/WIR_testset/ for the
-paper benchmark format). The LLM prompt-enrichment path (Llama-3) from the research repo is not
-part of this release — author prompt CSVs directly (or reuse data/WIR_testset/).
+The input CSV needs `prompt`, `object_name`, `target_words` columns (see the WIR test set on HF:
+https://huggingface.co/datasets/benf22/wir-testset for the paper benchmark format). The LLM
+prompt-enrichment path (Llama-3) from the research repo is not part of this release — author prompt
+CSVs directly (or download the WIR test set from HF and reuse it).
 """
 from __future__ import annotations
 
